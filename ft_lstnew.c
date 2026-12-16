@@ -10,9 +10,9 @@ t_list	*ft_lstnew(void *content)
     if (!new_node)
 		return (NULL);
 
-    new_node->content = content;  
+    new_node->content = content;
     new_node->next = NULL;
-    return new_node;  
+    return new_node;
 }
 int	main(void)
 {
