@@ -9,6 +9,8 @@ t_list  *ft_lstmap(t_list *lst,void *(*f)(void *),void (*del)(void *))
 
     if (!lst || !f || !del)
 		return (NULL);
+    
+    new_list = NULL;
     while(lst)
     {
         content=f(lst->content);
@@ -17,11 +19,11 @@ t_list  *ft_lstmap(t_list *lst,void *(*f)(void *),void (*del)(void *))
         if(!new_node)
         {
             del(content);
-            ft_lstclear(&new_node,del);
+            ft_lstclear(&new_list,del);
             return NULL; 
         }
         ft_lstadd_back(&new_list,new_node);
         lst=lst->next;
-        return new_list;
     }
-    }
+    return new_list;
+}

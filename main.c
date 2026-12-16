@@ -2,21 +2,27 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+static void	*make_x(void *content)
+{
+	char	*str;
+
+	str = ft_strdup((char *)content);
+	if (str)
+		str[0] = 'X';
+	return (str);
+}
+
 int	main(void)
 {
-	t_list	*head;
-	t_list	*n1;
-	t_list	*n2;
+	t_list	*lst;
+	t_list	*mapped;
 
-	head = NULL;
-	n1 = ft_lstnew("Istanbul");
-	n2 = ft_lstnew("42");
-	ft_lstadd_front(&head, n1);
-	ft_lstadd_front(&head, n2);
-	printf("Boyut: %d\n", ft_lstsize(head));
-	printf("1. dugum: %s\n", (char *)head->content);
-	printf("2. dugum: %s\n", (char *)head->next->content);
-	free(n1);
-	free(n2);
+	lst = ft_lstnew(ft_strdup("merhaba"));
+	ft_lstadd_back(&lst, ft_lstnew(ft_strdup("42")));
+	mapped = ft_lstmap(lst, make_x, free);
+	printf("Eski: %s -> %s\n", (char *)lst->content, (char *)lst->next->content);
+	printf("Yeni: %s -> %s\n", (char *)mapped->content, (char *)mapped->next->content);
+	ft_lstclear(&lst, free);
+	ft_lstclear(&mapped, free);
 	return (0);
 }
