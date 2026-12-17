@@ -1,4 +1,5 @@
 #include "libft.h"
+#include <stdio.h>
 
 char *ft_strtrim(char const *s1, char const *set)
 {
@@ -16,5 +17,13 @@ char *ft_strtrim(char const *s1, char const *set)
     while(s1[end] && ft_strchr(set,s1[end-1]))
         end--;
 
-    return (ft_substr(s1,start,end-start));    
+    return (ft_substr(s1,start,end-start));
+}
+
+int main()
+{
+    char s1[]="xxxmerhxabaxxx";
+    char s2[]="x";
+
+    printf(s1,s2);
 }

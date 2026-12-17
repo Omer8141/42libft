@@ -52,11 +52,9 @@ char	**ft_split(char const *s, char c)
 	j = 0;
     if(!s)
         return NULL;
-
-    words=(char **)malloc(sizeof(char *) * (ft_count_words(s,c)+1));
+    words=(char **)ft_calloc((ft_count_words(s,c)+1), sizeof(char *));
     if (!words)
 		return (NULL);
-
     while(s[i])
     {
         if(s[i]!=c)
@@ -69,7 +67,6 @@ char	**ft_split(char const *s, char c)
         else
             i++;
     }    
-    words[j]=NULL;
     return words;  
 }
 int	main(void)

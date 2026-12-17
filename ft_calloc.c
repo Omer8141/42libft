@@ -18,7 +18,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 #include <stdio.h>
 #include <stdlib.h>
 
-int	main(void)
+/*int	main(void)
 {
 	int		*arr;
 	void	*zero_ptr;
@@ -39,4 +39,4 @@ int	main(void)
 		printf("0 testi basarili, adres: %p\n", zero_ptr);
 	free(zero_ptr);
 	return (0);
-}
+}*/
