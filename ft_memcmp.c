@@ -9,8 +9,8 @@ int     ft_memcmp(const void *s1, const void *s2, size_t n)
     size_t i;
 
     i=0;
-    ptr1=(char *)s1;
-    ptr2=(char *)s2;
+    ptr1=(const unsigned  char *)s1;
+    ptr2=(const unsigned  char *)s2;
 
     while(i<n)
     {

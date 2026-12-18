@@ -1,7 +1,7 @@
 #include "libft.h"
 #include <stdio.h>
 
-char    *ft_strrchr(char *s,int c)
+char    *ft_strrchr(const char *s,int c)
 {
     int i;
 
@@ -16,8 +16,8 @@ char    *ft_strrchr(char *s,int c)
     return 0;
 }
 
-/*int main(void)
+int main(void)
 {
     char    s[10]="abcdabc";
     printf("%s\n", ft_strrchr(s, 'a'));
-}*/
+}

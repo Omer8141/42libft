@@ -1,7 +1,7 @@
 #include "libft.h"
 #include <stdio.h>
 
-size_t  ft_strlcpy(char *dest,char *src,size_t n)
+size_t  ft_strlcpy(char *dest,const char *src,size_t n)
 {
     size_t i;
     
@@ -18,11 +18,11 @@ size_t  ft_strlcpy(char *dest,char *src,size_t n)
     return (ft_strlen(src));
 }
 
-/*int	main(void)
+int	main(void)
 {
 	char	dst[5];
 	size_t	len;
 	len = ft_strlcpy(dst, "merhaba", sizeof(dst));
 	printf("dst: %s | src uzunlugu: %zu\n", dst, len);
 	return (0);
-}*/
+}

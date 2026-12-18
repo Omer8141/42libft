@@ -5,7 +5,7 @@ size_t  ft_strlcat(char *dest,const char *src,size_t destsize)
 {
     size_t destlen;
     size_t srclen;
-    size_t i;
+    size_t i;   
     
     destlen=ft_strlen(dest);
     srclen=ft_strlen(src);
@@ -26,11 +26,11 @@ size_t  ft_strlcat(char *dest,const char *src,size_t destsize)
     return (destlen+srclen);
 }   
 
-/*int	main(void)
+int	main(void)
 {
 	char	dst[0] = "";
 	size_t	res;
 	res = ft_strlcat(dst, "haba!", sizeof(dst));
 	printf("dst: %s | donus: %zu\n", dst, res);
 	return (0);
-}*/
+}

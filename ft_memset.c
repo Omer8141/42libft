@@ -3,13 +3,13 @@
 
 void    *ft_memset(void *array,int value,size_t len){
     size_t i;
-    char *ptr;
+    unsigned char *ptr;
 
     i=0;
-    ptr=(char *)array;
+    ptr=(unsigned char *)array;
 
     while(i<len){
-        ptr[i]=value;
+        ptr[i]=(unsigned char )value;
         i++;
     }
     return ptr;

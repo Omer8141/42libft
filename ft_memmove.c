@@ -19,8 +19,7 @@ void    *ft_memmove(void *dest,const void *src,size_t n)
     }
     else
     {
-      while(n--)
-        *ptr1++ = *ptr2++;
+        ft_memcpy(ptr1,ptr2,n);
     }
     return (dest);
 }
@@ -29,7 +28,7 @@ int	main(void)
 {
 	char	str[] = "abcdef";
 
-	ft_memmove(str + 2, str, 4);
+	ft_memmove(str, str+2, 4);
 	printf("Sonuc: %s\n", str);
 	return (0);
 }

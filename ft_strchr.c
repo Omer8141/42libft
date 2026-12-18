@@ -10,17 +10,18 @@ char    *ft_strchr(const char *s,int c)
     while(s[i]!='\0')
     {
         if(s[i]==(char)c)
-        return (char *)(s+i);
+            return (char *)(s+i);
 
         i++;
     }
     if ((char)c == '\0')
-		return ((char *)(s + i));   
-    return 0;
+		return ((char *)(s + i));
+    return (NULL);
 }
 
 int main(void)
 {
-    char    s[10]="abcdabc";
-    printf("%s\n", ft_strchr(s, 'c'));
+    char    s[10]="abdef";
+    printf("%p\n", ft_strchr(s, 'c'));
+    return 0;
 }
