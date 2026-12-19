@@ -1,17 +1,18 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_bzero.c                                         :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 16:00:20 by okaratep          #+#    #+#             */
+/*   Updated: 2026/12/19 16:00:45 by okaratep         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
-#include<stdio.h>
 
-void    ft_bzero(void *b,size_t i)
+void	ft_bzero(void *b, size_t i)
 {
-    ft_memset(b,'\0',i);
+	ft_memset(b, '\0', i);
 }
-
-/*int main(){
-
-    char dizi[10]; 
-    ft_bzero(dizi,10);
- 
-    ft_memset(dizi,'4',5);
-    
-    printf("%s\n", dizi);
-}*/

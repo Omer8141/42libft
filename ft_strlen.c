@@ -1,14 +1,23 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strlen.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 16:33:04 by okaratep          #+#    #+#             */
+/*   Updated: 2026/12/19 16:34:04 by okaratep         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
-#include<stdio.h>
-#include <stdlib.h>
 
 size_t	ft_strlen(const char *s)
 {
-    int i;
-    i=0;
+	int	i;
 
-    while(s[i]!='\0')
-        i++;
-
-    return i;
+	i = 0;
+	while (s[i] != '\0')
+		i++;
+	return (i);
 }

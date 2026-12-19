@@ -1,16 +1,18 @@
-#include<stdio.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_isalpha.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 16:03:47 by okaratep          #+#    #+#             */
+/*   Updated: 2026/12/19 16:03:51 by okaratep         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
 
-int ft_isalpha(int c){
-    if((c<='Z' && c>='A') || (c<='z' && c>='a'))
-    return 1;
-
-    return 0;
-}
-/*int main()
+int	ft_isalpha(int c)
 {
-    char x='5';
-
-    printf("%d\n", ft_isalpha(x)); 
-    
-}*/
-
+	if ((c <= 'Z' && c >= 'A') || (c <= 'z' && c >= 'a'))
+		return (1);
+	return (0);
+}

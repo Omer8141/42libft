@@ -1,24 +1,22 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstdelone.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/19 16:13:39 by okaratep          #+#    #+#             */
+/*   Updated: 2026/12/19 16:13:42 by okaratep         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdlib.h>
 
-void    ft_lstdelone(t_list *lst,void (*del)(void *))
+void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
-    if (!lst || !del)
+	if (!lst || !del)
 		return ;
-    del(lst->content);
-    free(lst);    
-}
-#include "libft.h"
-#include <stdio.h>
-#include <stdlib.h>
-
-int	main(void)
-{
-	t_list	*node;
-
-	node = ft_lstnew(ft_strdup("merhaba"));
-	printf("once: %s\n", (char *)node->content);
-	ft_lstdelone(node, free);
-	printf("bitti\n");
-	return (0);
+	del(lst->content);
+	free(lst);
 }
