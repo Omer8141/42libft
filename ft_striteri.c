@@ -6,7 +6,7 @@
 /*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 16:28:47 by okaratep          #+#    #+#             */
-/*   Updated: 2026/12/19 16:28:50 by okaratep         ###   ########.fr       */
+/*   Updated: 2026/12/19 17:10:39 by okaratep         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,10 +24,4 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 		f(i, &s[i]);
 		i++;
 	}
-}
-
-static void	ft_test_func(unsigned int i, char *c)
-{
-	if (i % 2 == 0 && *c >= 'a' && *c <= 'z')
-		*c = *c - 32;
 }

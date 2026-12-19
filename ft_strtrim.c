@@ -6,7 +6,7 @@
 /*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 16:36:33 by okaratep          #+#    #+#             */
-/*   Updated: 2026/12/19 16:36:35 by okaratep         ###   ########.fr       */
+/*   Updated: 2026/12/19 17:33:52 by okaratep         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	while (s1[start] && ft_strchr(set, s1[start]))
 		start++;
 	end = ft_strlen(s1);
-	while (s1[end] && ft_strchr(set, s1[end - 1]))
+	while (end > start && ft_strchr(set, s1[end - 1]))
 		end--;
 	return (ft_substr(s1, start, end - start));
 }

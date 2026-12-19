@@ -6,7 +6,7 @@
 /*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 16:26:57 by okaratep          #+#    #+#             */
-/*   Updated: 2026/12/19 16:27:31 by okaratep         ###   ########.fr       */
+/*   Updated: 2026/12/19 17:18:13 by okaratep         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -74,23 +74,24 @@ char	**ft_split(char const *s, char c)
 	int		j;
 	char	**words;
 
-	i = 0;
-	j = 0;
 	if (!s)
 		return (NULL);
+	i = 0;
+	j = 0;
 	words = (char **)ft_calloc((ft_count_words(s, c) + 1), sizeof(char *));
 	if (!words)
 		return (NULL);
 	while (s[i])
 	{
-		if (s[i] != c)
-		{
-			words[j] = word_splitter(&s[i], c);
-			while (s[i] && s[i] != c)
-				i++;
-			j++;
-		}
-		else
+		while (s[i] && s[i] == c)
+			i++;
+		if (!s[i])
+			break ;
+		words[j] = word_splitter(&s[i], c);
+		if (!words[j])
+			return (free_all(words));
+		j++;
+		while (s[i] && s[i] != c)
 			i++;
 	}
 	return (words);

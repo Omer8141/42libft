@@ -6,7 +6,7 @@
 /*   By: okaratep <okaratep@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 16:34:22 by okaratep          #+#    #+#             */
-/*   Updated: 2026/12/19 16:34:38 by okaratep         ###   ########.fr       */
+/*   Updated: 2026/12/19 17:09:56 by okaratep         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,11 +31,4 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	}
 	str[i] = '\0';
 	return (str);
-}
-
-static char	ft_test_func(unsigned int i, char c)
-{
-	if (i % 2 == 0 && c >= 'a' && c <= 'z')
-		return (c - 32);
-	return (c);
 }
