@@ -1,5 +1,19 @@
 #include "libft.h"
 
+static char	**free_all(char **words)
+{
+	size_t	i;
+
+	i = 0;
+	while (words[i])
+	{
+		free(words[i]);
+		i++;
+	}
+	free(words);
+	return (NULL);
+}
+
 static int      ft_count_words(const char *s,char c)
     {
         size_t i;
